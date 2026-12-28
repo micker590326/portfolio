@@ -35,5 +35,5 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 
 - **Business & Analytical:** retail field observation, competitor information collection, category & trend comparison, KPI tracking, questionnaire design, chi-square testing, customer pain points & SWOT
 - **Data & Technical:** Excel, Power BI, SQL, Python, SPSS
-- **Certifications:** Microsoft Office Specialist (MOS) – Word Expert, Excel Expert (Microsoft 365 Apps); Information Technology Specialist (ITS) – Python, Databases
+- **Certifications:** Microsoft Office Specialist (MOS) – Word Expert, Excel Expert (Microsoft 365 Apps); Information Technology Specialist (ITS) – Python, Databases; NVIDIA Deep Learning Institute – Getting Started with AI on Jetson Nano, Certificate of Competency (2025); NVIDIA Deep Learning Institute – Getting Started with AI on Jetson Nano, Certificate of Competency (2025)
 - **Languages:** Mandarin (native); English — able to read work documents, currently studying
