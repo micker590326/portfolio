@@ -28,7 +28,7 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 - Integrated 84,000+ quality records into a dashboard tracking yield, defect rate, and KPIs, used daily by my manager and iterated from feedback, alongside the existing Excel workflow.
 - Built cross-filtering and drill-down by material, supplier, and part to locate defect sources, with trend and year-over-year comparison.
 - Iterated through manager review cycles, fixing filter-scope logic, timezone date handling, and external-library dependency issues so the dashboard remained reliable in daily use.
-- Interactive demo: [qa-dashboard-demo.html](qa-dashboard-demo.html)
+- Interactive demo: [QA Dashboard Demo](https://micker590326.github.io/portfolio/qa-dashboard-demo.html)
 - Note: the demo uses a fully simulated 36,000-row dataset only. Supplier names, part numbers, orders, dates, quantities, categories, and defect notes are fictional; no internal company data is published.
 
 ## Skills
