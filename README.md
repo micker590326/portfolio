@@ -9,7 +9,7 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 - Prepared data in SQL (dim/fct tables), then built dashboards in Power BI covering product sales, customer/product structure, salesperson annual performance, CRM, and home-appliance retail sales (kitchen appliances, audio-visual, small living appliances, and air-conditioning).
 - Used slicers, trends, and category comparison to create a single viewing entry point, so category, brand, and sales performance can be filtered and compared on one screen instead of opening report by report.
 - Representative live dashboard: home-appliance retail sales, 27,391 transactions
-- Live interactive dashboard: https://app.powerbi.com/view?r=eyJrIjoiY2E3NzAzMWYtM2NiOS00NzMzLWFlOWMtYTYyNTU3NWRiNDQ5IiwidCI6IjcwODk3ZDZmLTBhNDgtNDlkZS04ODBmLTI3ZDhhZDQ1ZDc2ZSIsImMiOjEwfQ%3D%3D
+- Live interactive dashboard: https://reurl.cc/gx0G6V
 
 ## 2. Low-Cost Airline Satisfaction Survey (202 responses)
 
@@ -28,7 +28,7 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 - Integrated 84,000+ quality records into a dashboard tracking yield, defect rate, and KPIs, used daily by my manager and iterated from feedback, alongside the existing Excel workflow.
 - Built cross-filtering and drill-down by material, supplier, and part to locate defect sources, with trend and year-over-year comparison.
 - Iterated through manager review cycles, fixing filter-scope logic, timezone date handling, and external-library dependency issues so the dashboard remained reliable in daily use.
-- Interactive demo: [QA Dashboard Demo](https://micker590326.github.io/portfolio/qa-dashboard-demo.html)
+- Interactive demo: [QA Dashboard Demo](https://reurl.cc/3RjX6L)
 - Note: the demo uses a fully simulated 36,000-row dataset only. Supplier names, part numbers, orders, dates, quantities, categories, and defect notes are fictional; no internal company data is published.
 
 ## Skills
