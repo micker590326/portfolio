@@ -72,9 +72,11 @@ VBA macro course practice that automatically filters factory data and summarises
 
 ![Excel VBA auto-filter factory statistics course practice](images/excel-vba.png)
 
+![Excel VBA auto-filter factory statistics code (continued)](images/excel-vba-code2.png)
+
 ![Excel VBA auto-filter factory statistics result](images/excel-vba-result.png)
 
-> 課程練習（虛構資料）：以 Excel VBA 巨集自動篩選工廠資料並彙總統計，上圖為程式碼、下圖為執行結果。
+> 課程練習（虛構資料）：以 Excel VBA 巨集自動篩選工廠資料並彙總統計，上兩圖為完整程式碼、末圖為執行結果。
 > 解決重複手動篩選與整理報表耗時、易漏的問題。
 
 ## Power BI
