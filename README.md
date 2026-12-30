@@ -35,6 +35,8 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 
 ## Excel — Course Practice
 
+> 產業尖兵行銷科技數據分析課程練習；以下皆為課程練習，資料為虛構範例。
+
 Screenshots from Excel coursework (產業尖兵 marketing-technology data analysis programme). All names, figures, and amounts are fictional practice data; original course files are not published.
 
 ### PivotTable sales summary
@@ -43,11 +45,17 @@ Sales totals by dealer, product, and quarter, with region and year filters.
 
 ![Excel PivotTable course practice](images/excel-pivot.png)
 
+> 課程練習（虛構資料）：以 Excel 樞紐分析表依經銷商、產品與季度彙總銷售額，並用地區、年度篩選。
+> 解決原始明細過多、難以快速比較各類別銷售表現的問題。
+
 ### VLOOKUP lookup and calculation
 
 Grade-based lookup for bonus item and salary-adjustment rate, then computing the new salary.
 
 ![Excel VLOOKUP course practice](images/excel-vlookup.png)
+
+> 課程練習（虛構資料）：以 VLOOKUP 依等級查出獎勵品項與調薪比率，再計算調整後薪資。
+> 解決人工逐筆對照對照表耗時且易出錯的問題。
 
 ### COUNT / COUNTIF conditional counting
 
@@ -55,18 +63,32 @@ Counting records with performance figures, blanks, and salaries above a threshol
 
 ![Excel COUNTIF course practice](images/excel-countif.png)
 
+> 課程練習（虛構資料）：以 COUNT、COUNTBLANK、COUNTA 與 COUNTIF 統計有業績、空白及薪資高於門檻的人數。
+> 解決需快速盤點資料完整度與條件人數的問題。
+
 ### VBA automation — auto-filter factory statistics
 
 VBA macro course practice that automatically filters factory data and summarises statistics by factory.
 
 ![Excel VBA auto-filter factory statistics course practice](images/excel-vba.png)
 
+![Excel VBA auto-filter factory statistics result](images/excel-vba-result.png)
+
+> 課程練習（虛構資料）：以 Excel VBA 巨集自動篩選工廠資料並彙總統計，上圖為程式碼、下圖為執行結果。
+> 解決重複手動篩選與整理報表耗時、易漏的問題。
+
 ## Power BI
+
+> 產業尖兵行銷科技數據分析課程練習；資料為虛構範例。
+> 以 SQL 整理 dim/fct 資料表後，用 Power BI 建立家電零售銷售儀表板，含篩選器、趨勢與類別比較。
+> 解決銷售資料分散、難以在同一畫面比較類別與期間表現的問題。
 
 - Home-appliance retail sales dashboard, 27,391 transactions, built independently from course data: **[Open the live Power BI dashboard](https://reurl.cc/gx0G6V)**
 - Slicers, trend charts, and category comparison on one screen; data prepared in SQL (dim/fct) before modelling in Power BI.
 
 ## SQL — Course Practice
+
+> 產業尖兵行銷科技數據分析課程練習；以下皆為課程練習，資料為虛構範例。
 
 Screenshots from MS-SQL Server / T-SQL coursework. All data is fictional practice data; original course files are not published.
 
@@ -76,11 +98,17 @@ Joining member and loan-history tables to total fines per member and filter grou
 
 ![SQL JOIN GROUP BY HAVING course practice](images/sql-join-having.png)
 
+> 課程練習（虛構資料）：以 MS-SQL Server／T-SQL 的 JOIN 連結會員與借閱紀錄，再用 GROUP BY 彙總罰金、HAVING 篩選高於門檻者。
+> 解決資料分散在多張表、難以找出高罰金會員的問題。
+
 ### CTE and subquery
 
 Common table expression with a correlated subquery and multi-table joins to count reservations per title.
 
 ![SQL CTE subquery course practice](images/sql-cte.png)
+
+> 課程練習（虛構資料）：以 T-SQL 的 CTE 與子查詢搭配多表 JOIN，統計每種書籍的預約次數。
+> 解決複雜查詢難以拆解與維護的問題，讓邏輯更清楚。
 
 ## Skills
 
