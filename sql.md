@@ -1,19 +1,17 @@
-# SQL — Course Practice
+# SQL — 課程練習（Course Practice）
 
 > 產業尖兵行銷科技數據分析課程練習；以下皆為課程練習，資料為虛構範例。
 
 [← 返回首頁](README.md)
 
-MS-SQL Server / T-SQL exercises using fictional practice data. Screenshots are course practice only.
-
-### JOIN + GROUP BY + HAVING — members with total fines over NT$100
+### 多表連結與彙總篩選（JOIN + GROUP BY + HAVING）— 總罰金超過 NT$100 的會員
 
 ![SQL JOIN GROUP BY HAVING course practice](images/sql-join-having.png)
 
 > 課程練習（虛構資料）：以 MS-SQL Server／T-SQL 的 JOIN 連結會員與借閱紀錄，再用 GROUP BY 彙總罰金、HAVING 篩選高於門檻者。
 > 解決資料分散在多張表、難以找出高罰金會員的問題。
 
-### CTE + subquery — reservation count by book
+### CTE 與子查詢（CTE + Subquery）— 各書籍預約次數
 
 ![SQL CTE subquery course practice](images/sql-cte.png)
 
