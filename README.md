@@ -55,6 +55,12 @@ Counting records with performance figures, blanks, and salaries above a threshol
 
 ![Excel COUNTIF course practice](images/excel-countif.png)
 
+### VBA automation — auto-filter factory statistics
+
+VBA macro course practice that automatically filters factory data and summarises statistics by factory.
+
+![Excel VBA auto-filter factory statistics course practice](images/excel-vba.png)
+
 ## Power BI
 
 - Home-appliance retail sales dashboard, 27,391 transactions, built independently from course data: **[Open the live Power BI dashboard](https://reurl.cc/gx0G6V)**
