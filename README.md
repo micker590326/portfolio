@@ -19,7 +19,7 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 
 - Prepared data in SQL (dim/fct tables), then built dashboards in Power BI covering product sales, customer/product structure, salesperson annual performance, CRM, and home-appliance retail sales (kitchen appliances, audio-visual, small living appliances, and air-conditioning).
 - Used slicers, trends, and category comparison to create a single viewing entry point, so category, brand, and sales performance can be filtered and compared on one screen instead of opening report by report.
-- Representative live dashboard: home-appliance retail sales, 27,391 transactions
+- Two live dashboards: home-appliance retail sales (27,391 transactions) and customer & product analysis（客戶產品分析儀表板）
 - **[Open the live Power BI dashboard](https://reurl.cc/gx0G6V)**
 
 ### Low-Cost Airline Satisfaction Survey (202 responses)
@@ -38,12 +38,12 @@ Management Science graduate (Tamkang University, 2026) with frontline retail exp
 > 以下皆為課程練習，資料為虛構範例。
 
 - [Excel](excel.md) — PivotTable、VLOOKUP、COUNTIF、VBA 自動篩選工廠統計（完整程式碼＋結果）
-- [Power BI](powerbi.md) — 家電零售銷售儀表板
+- [Power BI](powerbi.md) — 家電零售、客戶產品分析兩個儀表板
 - [SQL](sql.md) — JOIN + GROUP BY + HAVING、CTE 與子查詢
 
 ## Skills
 
 - **Business & Analytical:** retail operations and sales reporting, category & trend comparison, KPI tracking, questionnaire design, chi-square testing, customer pain points & SWOT
-- **Data & Technical:** Excel (PivotTable, VLOOKUP, COUNTIF), Power BI, SQL (JOIN, GROUP BY, HAVING, CTE, subqueries), Python, SPSS
+- **Data & Technical:** Excel (PivotTable, VLOOKUP, COUNTIF, VBA), Power BI (2 dashboards: home-appliance retail, customer & product analysis), SQL (JOIN, GROUP BY, HAVING, CTE, subqueries), Python, SPSS
 - **Certifications:** Microsoft Office Specialist (MOS) – Word Expert, Excel Expert (Microsoft 365 Apps); Information Technology Specialist (ITS) – Python, Databases; NVIDIA Deep Learning Institute – Getting Started with AI on Jetson Nano, Certificate of Competency (2025)
 - **Languages:** Mandarin (native); English — able to read work documents, presented a university project in English, currently studying
